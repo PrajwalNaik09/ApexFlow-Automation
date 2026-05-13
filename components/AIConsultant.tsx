@@ -30,7 +30,7 @@ const AIConsultant: React.FC<AIConsultantProps> = ({ onClose }) => {
 
     try {
       // Create instance right before use to ensure the latest API key is used
-      const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+      const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });
       
       // Reconstruct conversation history into a single prompt for robust text generation
       const historyContext = messages.map(m => `${m.role === 'user' ? 'Client' : 'Architect'}: ${m.text}`).join('\n');
