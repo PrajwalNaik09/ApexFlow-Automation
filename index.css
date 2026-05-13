@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  Basic styles if needed, though most things are handled via CDN or inline styles.
+  This file ensures the link in index.html is valid.
+*/
